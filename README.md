@@ -3,11 +3,8 @@
 
 **MASTER ARCHIVE OF THE FOUR RESEARCH AND DESIGN ARCHIVES**  
 **Index général des quatre archives de recherche et de conception**
-
 **Reference date / Date de référence:** December 24, 2026 / 24 décembre 2026
-
 **Languages / Langues:** English / Français
-
 **Overall status / Statut global:** Research, prototypes, and draft licenses — no legal validation or real-world testing is claimed.  
 Recherche, prototypes et projets de licence — aucune validation juridique ni expérimentation sur le terrain n’est revendiquée.
 
