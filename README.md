@@ -1,7 +1,7 @@
 # OPEN SOURCE → OPEN COMMONS → DYNAMIC COMMONS
 # README GLOBAL / GLOBAL PROJECT README
 
-**Master dossier of the four research and design archives**  
+**Master Archive of the Four Research and Design Archives**  
 **Master index for the four research and design archives**  
 **Reference date / Date de référence:** 24 décembre / December 24, 2026  
 **Languages / Langues:** Français et English  
