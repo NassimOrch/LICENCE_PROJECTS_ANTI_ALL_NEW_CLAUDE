@@ -1,11 +1,11 @@
 # OPEN SOURCE → OPEN COMMONS → DYNAMIC COMMONS
 # README GLOBAL / GLOBAL PROJECT README
 
-**Dossier maître des quatre archives de recherche et de conception**  
+**Master dossier of the four research and design archives**  
 **Master index for the four research and design archives**  
-**Date de référence / Reference date:** 24 décembre / December 24, 2026  
-**Langues / Languages:** Français et English  
-**Statut global / Overall status:** recherche, prototypes et projets de licence — aucune validation juridique ou expérimentation terrain n'est revendiquée.
+**Reference date / Date de référence:** 24 décembre / December 24, 2026  
+**Languages / Langues:** Français et English  
+**Overall status / Statut global:** recherche, prototypes et projets de licence — aucune validation juridique ou expérimentation terrain n'est revendiquée.
 
 ---
 
