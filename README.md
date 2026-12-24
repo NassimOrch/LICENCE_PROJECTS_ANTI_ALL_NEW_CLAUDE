@@ -9,6 +9,441 @@
 
 ---
 
+# PART I — ENGLISH GLOBAL GUIDE
+
+## 1. Purpose of this master README
+
+This file is the common entry point for the following four archives:
+
+1. `LSPR1M_Complete_Package.zip`
+2. `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`
+3. `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip`
+4. `DCL_v4_COMPLETE_PACKAGE.zip`
+
+It explains their context, development order, research questions, changing conclusions, deliverables, file trees, prototypes, quality checks and remaining limitations.
+
+**These are not four releases of one already-stable software product.** They are four intellectual and documentary iterations in a research process that moved from a revenue-threshold license proposal, to a broad open-source resilience study, to an ecosystem-resilience function, and finally to a dynamic license whose permissions for an enterprise change according to a graduated suspicion score.
+
+The `v4` label in `DCL_v4_COMPLETE_PACKAGE.zip` identifies the fourth major project iteration. **It does not mean that the legal text is License Version 4.0.** The draft license is `DCL v0.1`; its calculation policy is `DCL-POLICY-0.1.1`.
+
+## 2. Archive inventory
+
+| Archive | Role in the research | Main contents | ZIP file entries | Approx. compressed size |
+|---|---|---|---:|---:|
+| `LSPR1M_Complete_Package.zip` | Initial revenue-threshold hypothesis | Study, LSPR-1M draft, comparison workbook, design charter | 13 | 0.54 MB |
+| `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip` | Re-examination of the underlying problem | Strategic report, decision note, anti-capture governance blueprint, workbook, sources and QA | 28 | 3.3 MB |
+| `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip` | Ecosystem-resilience function exploration (OCRF) | FR/EN reports, specifications, Python engine, XLSX simulator, workspaces and snapshots | 292 | 26 MB |
+| `DCL_v4_COMPLETE_PACKAGE.zip` | Dynamic suspicion-based license formalization | FR/EN reports, FR/EN license drafts, specifications, engine, HTML/XLSX simulators, policy and QA | 43 | 0.86 MB |
+
+File counts refer to file entries in the inspected archives on 24 December 2026. Compressed sizes are approximate.
+
+## 3. Shared context and research problem
+
+An open project can provide an enterprise with code, contributions, tools, libraries, formats and an ecosystem. The enterprise may then become commercially successful. The problem is not success itself; it is whether collective dependence can be converted into exclusionary control: user lock-in, incompatibility, access restrictions, governance capture, obstruction of forks, control over community assets or asymmetric value extraction.
+
+The ship metaphor became a guiding idea: the open ecosystem is the sea, and enterprises are ships that may grow and prosper. The risk is not size by itself. The risk is that an enterprise fills its hold with dependencies and barriers until the commons becomes less free, less portable or less viable for everyone else.
+
+The research question consequently became more specific: **can an enterprise's free-use authorization depend on its conduct, and can that authorization change automatically as suspicion indicators appear or are rebutted?** This is the central question of DCL v0.1. Earlier packages document the hypotheses and models that led to it.
+
+## 4. Development chronology
+
+> This chronology describes the logical order of the research iterations and project stages. All four archive families carry the reference date 24 December 2026; changelogs and snapshots preserve milestone order, but they are not a second-by-second timestamped audit trail.
+
+### Iteration 1 — LSPR-1M: the initial revenue-threshold hypothesis
+
+**Archive:** `LSPR1M_Complete_Package.zip`  
+**Internal folder:** `LSPR1M_Project/`  
+**Question:** can a license allow free commercial use below a revenue threshold and require a separate commercial license above it?
+
+The USD 1 million threshold was an initial proposal, not a research finding. The report treated it as a hypothesis to compare with alternatives and to test against corporate groups, startups, subsidiaries and avoidance risks.
+
+**Conclusion:** a revenue-based restriction may be a commercial contract mechanism, but it should not be presented as a recognized Open Source license without addressing user-discrimination requirements. No evidence established USD 1 million as the optimal threshold. The initial study therefore did not endorse that amount as an economic truth.
+
+**Contribution:** framing of economic capture, initial legal/commercial analysis, a threshold-license draft, a comparison workbook and the collection's editorial identity.
+
+### Iteration 2 — Open Source Resilience v2.0: start from the problem, not the threshold
+
+**Archive:** `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`  
+**Internal folder:** `Open_Source_Resilience_Study_v2/`  
+**Question:** what combination of licenses, governance and market mechanisms best reduces capture without assuming that a financial threshold is the right answer?
+
+This iteration removes USD 1 million as a premise. It compares permissive licenses, copyleft, source-available models, independent governance, trademarks, portability, maintainer funding and competition-law limits.
+
+**Conclusion:** no license or revenue threshold can prevent monopoly by itself. The report recommends a layered resilience architecture, choosing licenses per component (for example Apache-2.0, GPL-3.0, AGPL-3.0 or MPL-2.0 depending on the use case), and adding governance, interoperability, funding and forkability. This is a risk-reduction framework, not a proven guarantee against monopoly.
+
+**Contribution:** broader license and market study, decision note, anti-capture governance blueprint, editorial design system and decision matrix.
+
+### Iteration 3 — Open Commons Resilience v3.0: explore a public ecosystem-resilience function
+
+**Archive:** `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip`  
+**Internal folder:** `Open_Commons_Resilience_v3/`  
+**Prototype:** Open Commons Resilience Function (OCRF)  
+**Question:** can a public, deterministic and auditable function track license compliance, commons capture and potentially anticompetitive conduct?
+
+This iteration explored three separate tracks:
+
+- **LCE — License Compliance Engine:** license obligations and recipient-specific compliance status;
+- **CRE — Commons Resilience Engine:** project continuity, concentration of keys and repositories, portability, forks and dependencies;
+- **MCR — Market Conduct Review:** indicators referred to human competition-law review.
+
+**Important historical clarification:** OCRF v3 did not implement the suspicion-score-based automatic switch from free authorization to paid or frozen status for a specific enterprise. It separated the three issues into distinct tracks. This was a more cautious resilience exploration, but it did not yet implement the exact mechanism later reaffirmed by the user. This divergence is preserved here rather than hidden.
+
+**Conclusion:** a function cannot honestly be called inviolable: its inputs, identities, keys, sources, upgrades and governance can be captured. The proposed target was a verifiable, versioned, signed and contestable function. The documented OCRF v3 prototype passed nine automated tests.
+
+**Contribution:** bilingual reports, decision briefs, function specifications, design systems, Python OCRF engine, XLSX simulator, three workspaces, progress snapshots and extensive visual QA renders.
+
+### Iteration 4 — Dynamic Commons License v0.1: formalize the exact switching mechanism
+
+**Archive:** `DCL_v4_COMPLETE_PACKAGE.zip`  
+**Project:** Dynamic Commons License (DCL)  
+**Policy:** `DCL-POLICY-0.1.1`  
+**Question:** can a public function calculate a suspicion level and automatically change an enterprise's authorization from free use to graduated restrictions, then provisional paid status or freeze, requiring the enterprise to rebut the indicators to regain free use?
+
+This iteration makes the dynamic switching mechanism the central subject. It does not silently replace that mechanism with ordinary auditing, a foundation, a conventional compliance process or competition law alone.
+
+**Provisional conclusion:** DCL v0.1 specifies a conditional state-based license. The score is a provisional contractual trigger, not a finding of guilt. The model, weights, thresholds and procedures remain experimental and require legal review, calibration and a real pilot.
+
+**Contribution:** full French and English reports, French and English draft licenses, function specifications, Python engine, offline HTML simulator, XLSX workbook, versioned JSON policy, hash manifest, automated tests and QA reports.
+
+## 5. Comparison of the four iterations
+
+| Dimension | LSPR-1M | Open Source Resilience v2 | Open Commons Resilience v3 / OCRF | DCL v4 / DCL v0.1 |
+|---|---|---|---|---|
+| Main subject | Commercial restriction above a revenue threshold | Overall resilience of open software | Ecosystem-resilience function and review | Dynamic change of an enterprise's permissions |
+| Trigger | Proposed revenue threshold | Architecture and governance measures | Separate compliance, resilience or market indicators | Evolving suspicion score |
+| License effect | Commercial license above the proposed threshold | No universal automatic switch proposed | No OCRF suspicion-score-based paid switch | Graduated restrictions, provisional paid or freeze |
+| Enterprise-specific | Primarily economic category | No single switching mechanism | Separate tracks | Yes, for the scored enterprise/group |
+| Response burden | Revenue definitions and declarations | Audit and governance recommendations | Track-specific procedures | Contractual rebuttal burden for indicators |
+| Software prototype | Scenario workbook | Decision matrix | OCRF Python + XLSX | DCL Python + HTML + XLSX |
+| Status | Analyzed hypothesis | Strategic recommendation | Resilience prototype | Experimental dynamic license draft |
+
+## 6. Archive contents and file trees
+
+### 6.1 `LSPR1M_Complete_Package.zip`
+
+**Internal root:** `LSPR1M_Project/`  
+**Nature:** compact initial research dossier.  
+**ZIP contents:** 13 files.
+
+```text
+LSPR1M_Complete_Package.zip
+└── LSPR1M_Project/
+    ├── README.md
+    ├── CHANGELOG.md
+    ├── build_report.py
+    ├── build_design_guide.py
+    ├── sources/registre_sources.md
+    └── deliverables/
+        ├── Charte_Graphique_Editoriale_LSPR1M_v1.0.pdf
+        ├── Charte_Graphique_Editoriale_LSPR1M_v1.0.docx
+        ├── Etude_Licence_Seuil_1M_USD_v1.0.pdf
+        ├── Etude_Licence_Seuil_1M_USD_v1.0.docx
+        ├── Projet_Licence_LSPR-1M_v0.1_FR.pdf
+        ├── Projet_Licence_LSPR-1M_v0.1_FR.docx
+        ├── Projet_Licence_LSPR-1M_v0.1_FR.md
+        └── Comparatif_Licences_Scenarios_LSPR1M.xlsx
+```
+
+**Start here:** `LSPR1M_Project/README.md`, then the study PDF and comparison workbook.
+
+**Deliverable roles:** the report evaluates the threshold idea; the LSPR-1M v0.1 text is a discussion draft, not a validated license; the workbook compares licenses and scenarios; the design charter defines the editorial identity; the source register records research references.
+
+**Package limit:** this complete ZIP does not include the three LSPR workspace backup archives. Those were delivered separately and are not inside `LSPR1M_Project/` in this package.
+
+### 6.2 `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`
+
+**Internal root:** `Open_Source_Resilience_Study_v2/`  
+**Nature:** strategic study rebuilt from the underlying problem.  
+**ZIP contents:** 28 files.
+
+```text
+Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip
+└── Open_Source_Resilience_Study_v2/
+    ├── README.md
+    ├── CHANGELOG.md
+    ├── MANIFEST_SHA256.md
+    ├── build_documents.py
+    ├── deliverables/
+    │   ├── Rapport_Open_Source_Resilience_v2.0.pdf/.docx/.md
+    │   ├── Note_de_decision_v2.0.pdf/.docx/.md
+    │   ├── Blueprint_Gouvernance_Anti_Capture_v2.0.pdf/.docx/.md
+    │   ├── Design_System_Open_Source_Resilience_v2.0.pdf/.docx/.md
+    │   └── Matrice_Decision_Open_Source_Resilience_v2.0.xlsx
+    ├── research/verified_evidence.md
+    ├── analysis/decision_logic.md
+    ├── design/
+    │   ├── Design_System_Open_Source_Resilience_v2.0.md
+    │   └── reference_style.docx
+    └── qa/deliverable_contacts/ (visual QA contact sheets)
+```
+
+**Start here:** `README.md`, then the main report PDF, decision note and decision matrix.
+
+**Deliverable roles:** the report compares options and recommends an architecture; the note summarizes decisions; the blueprint addresses anti-capture governance; the design system defines editorial rules; the matrix supports comparisons and scenarios; `verified_evidence.md` and `decision_logic.md` document the evidence and decision logic; `qa/` contains visual review previews.
+
+**Package limit:** v2 A/B/C workspace backup archives were emitted separately and are not embedded in this 28-file complete ZIP.
+
+### 6.3 `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip`
+
+**Internal root:** `Open_Commons_Resilience_v3/`  
+**Nature:** bilingual study and OCRF prototype.  
+**ZIP contents:** 292 file entries, including PNG previews, QA renders, snapshots and workspace copies. The larger size mainly reflects retained visual QA and history, not just reading deliverables.
+
+```text
+Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip
+└── Open_Commons_Resilience_v3/
+    ├── README_FR_EN.md
+    ├── PROJECT_CHARTER.md
+    ├── CHANGELOG.md
+    ├── IMPLEMENTATION_STATUS_FR_EN.md
+    ├── MANIFEST_SHA256.md
+    ├── build_documents.py
+    ├── build_design_en.py
+    ├── stages/
+    │   ├── STAGE_00_CHARTER.md
+    │   ├── STAGE_01_RESEARCH.md
+    │   ├── STAGE_02_FUNCTION_PROTOTYPE.md
+    │   ├── STAGE_03_FINAL_QA.md
+    │   └── stage02_workspace_A/ ... stage02_workspace_C/
+    ├── deliverables/
+    │   ├── Rapport_Open_Commons_Resilience_FR_v3.0.pdf/.docx
+    │   ├── Report_Open_Commons_Resilience_EN_v3.0.pdf/.docx
+    │   ├── Note_Decision_OCRF_FR_v3.0.pdf/.docx
+    │   ├── Decision_Brief_OCRF_EN_v3.0.pdf/.docx
+    │   ├── Specification_OCRF_FR_v3.0.pdf/.docx
+    │   ├── Specification_OCRF_EN_v3.0.pdf/.docx
+    │   ├── Design_System_Open_Commons_Resilience_v3.0.pdf/.docx
+    │   ├── Design_System_Open_Commons_Resilience_EN_v3.0.pdf/.docx
+    │   └── OCRF_Dynamic_Resilience_Simulator_v3.0.xlsx
+    ├── engine/
+    │   ├── ocrf.py
+    │   ├── policy/ocrf_policy_v0.1.0.json
+    │   ├── example_snapshot.json
+    │   ├── README_FR_EN.md
+    │   └── tests/test_ocrf.py
+    ├── research/SOURCE_REGISTER.md
+    ├── workspaces/
+    │   ├── A_PRIMARY/
+    │   ├── B_MIRROR/
+    │   └── C_ARCHIVE/
+    ├── backups/progress/ (Stage 00, 01 and 02 snapshots for A/B/C)
+    └── qa/ (PDF/DOCX renders, contact sheets and simulator previews)
+```
+
+**Start here:** `README_FR_EN.md`, `stages/STAGE_00_CHARTER.md`, `stages/STAGE_01_RESEARCH.md`, and the French/English reports.
+
+**Workspace roles:** `A_PRIMARY`, `B_MIRROR` and `C_ARCHIVE` contain the corresponding working copies. `backups/progress/` holds earlier stage snapshots. `stage02_workspace_A/B/C` are working copies associated with the Stage 02 prototype.
+
+**Package limit:** OCRF is not DCL. It does not switch an enterprise's license from free to paid or frozen on a suspicion score. It separates LCE, CRE and MCR tracks. It is an important intermediate exploration, but not the DCL v4 mechanism.
+
+### 6.4 `DCL_v4_COMPLETE_PACKAGE.zip`
+
+**Internal structure:** project files at ZIP root, without one enclosing project folder.  
+**Nature:** bilingual dynamic-license proposal and suspicion-function prototype.  
+**ZIP contents:** 43 files.
+
+```text
+DCL_v4_COMPLETE_PACKAGE.zip
+├── README_FR_EN.md
+├── PROJECT_CHARTER_FR_EN.md
+├── CHANGELOG.md
+├── IMPLEMENTATION_STATUS_FR_EN.md
+├── MANIFEST_SHA256.md
+├── build_docs.py
+├── make_reference_doc.py
+├── reference.docx
+├── deliverables/
+│   ├── Rapport_DCL_FR_v0.1.pdf/.docx
+│   ├── Report_DCL_EN_v0.1.pdf/.docx
+│   ├── DCL_License_Draft_FR_v0.1.pdf/.docx/.md
+│   ├── DCL_License_Draft_EN_v0.1.pdf/.docx/.md
+│   ├── Specification_Fonction_DCL_FR_v0.1.pdf/.docx/.md
+│   ├── DCL_Function_Spec_EN_v0.1.pdf/.docx/.md
+│   ├── Design_System_DCL_FR_EN_v0.1.pdf/.docx/.md
+│   └── DCL_Risk_State_Simulator_v0.1.xlsx
+├── engine/
+│   ├── dcl.py
+│   ├── dcl_simulator.html
+│   ├── README_FR_EN.md
+│   ├── DCL_RELEASE_MANIFEST.json
+│   ├── policy/dcl_policy_v0.1.1.json
+│   └── tests/test_dcl.py
+├── research/
+│   ├── RESEARCH_BASELINE_FR_EN.md
+│   ├── Rapport_DCL_FR_v0.1.md
+│   └── Report_DCL_EN_v0.1.md
+├── sources/SOURCE_REGISTER_FR_EN.md
+└── qa/release/
+    ├── FINAL_QUALITY_REPORT_FR_EN.md
+    ├── PDF_A4_CHECK.txt
+    ├── UNIT_TESTS.txt
+    ├── XLSX_ARCHIVE_CHECK.txt
+    └── DCL_RELEASE_MANIFEST.json
+```
+
+**Start here:** `README_FR_EN.md`, `PROJECT_CHARTER_FR_EN.md`, both main reports, both license drafts and `engine/README_FR_EN.md`.
+
+**DCL v0.1.1 reference states:**
+
+| Score | State | Reference effect |
+|---:|---|---|
+| Exactly 0 | `FREE` | Free use |
+| > 0 to < 20 | `LIGHT_RESTRICTION` | Light restriction for any positive suspicion |
+| 20 to < 40 | `MEDIUM_RESTRICTION` | Medium restriction |
+| 40 to < 60 | `STRONG_RESTRICTION` | Strong restriction |
+| 60 to < 80 | `PROVISIONAL_PAID` | Provisional paid authorization |
+| 80 to 100 | `FROZEN` | Freeze of future covered acts by the targeted enterprise |
+
+The policy contains seven indicator families with provisional weights: enclosure/lock-in (22), anti-fork/compatibility obstruction (18), asymmetric extraction (16), governance capture (14), retaliation/exclusion (12), transparency obstruction (10), and systemic dependency (8). Source reliability, freshness (180-day half-life), recurrence and impact modify the signal. Company size, revenue and success are not direct inputs. One unverified allegation alone cannot trigger paid or frozen status. An accepted rebuttal removes the relevant indicator; failure to respond within the contractual period adds a separate transparency-obstruction signal.
+
+**Package limit:** DCL v0.1 and policy DCL-POLICY-0.1.1 are experimental. A complete commercial tariff, financial escrow, refunds, real corporate-group identity registry, multi-party signatures, deployed append-only public log, independent oracle service and production integrations are not implemented. Final A/B/C workspaces and progressive snapshots were delivered as separate companion archives, not inside the 43-file Complete Package; see Section 10.
+
+## 7. What actually changed between OCRF v3 and DCL v4
+
+These two prototypes must not be merged under one name:
+
+- **OCRF v3** is a three-track ecosystem-resilience engine. It classifies signals, triggers reviews or continuity measures, and does not let an algorithm alone make a monopoly finding or terminate copyright rights. It does not grant an enterprise paid or frozen status based on a suspicion score.
+- **DCL v4** was built specifically to formalize that switching mechanism. The suspicion score is the contractual trigger; states are graduated; the transition to `PROVISIONAL_PAID` or `FROZEN` is designed not to wait for a final legal judgment; the enterprise bears a contractual rebuttal burden to regain free use.
+
+DCL does not eliminate the difficulties identified in OCRF. It carries them forward as limitations, safeguards and implementation work: source quality, identity errors, false positives, strategic reporting, capture of the function, downstream rights, privacy, competition law, proportionality and jurisdictional enforcement.
+
+## 8. Legal, conceptual and technical distinctions
+
+1. **Open Source and economic justice are not synonyms.** OSI criteria define a license category; they are not, by themselves, a complete theory of economic justice. Conversely, a conditional license can be a commercial or contractual choice without being a recognized Open Source license.
+2. **Contractual suspicion is not judicial proof.** DCL provides provisional contractual consequences before a final finding. The score is not proof of antitrust infringement or a legal verdict of guilt.
+3. **A contractual rebuttal burden does not rewrite public law.** An enterprise may have to provide evidence to retain free authorization, but a license cannot change mandatory evidentiary burdens that apply to a public authority or court.
+4. **Paid status must be fully specified before deployment.** A calculation base, tariff, possible caps, effective date, escrow, refunds and audit rules are required. The current version is not ready to receive payments.
+5. **A freeze does not erase distributed copies.** It concerns future covered acts by the identified enterprise, within the applicable text and law. It does not automatically erase independent downstream recipients' rights.
+6. **A hash is not inviolability.** SHA-256 detects a change if the reference digest is retained independently. It does not prove indicator truth, protect a signing key by itself or replace a multi-party public log.
+7. **A software test does not validate the social model.** Tests verify that code applies configured rules; they do not establish that weights are fair, the score predicts abuse, or the license is enforceable in every jurisdiction.
+
+## 9. Shared editorial identity
+
+The project iterations use the same institutional editorial direction, adapted slightly to content:
+
+| Color | HEX | Role |
+|---|---|---|
+| Midnight Navy | `#12243A` | Structure, expertise, headings |
+| Digital Teal | `#0B817B` | Institutional accent and structural cues |
+| Soft Mint | `#E3F1EE` | Explanatory and secondary surfaces |
+| Alert Coral | `#D96557` | Alerts and critical items |
+| Signal Amber | `#E9B75C` | Caution and review states |
+| Paper White | `#F5F6F7` | Main background and reading comfort |
+
+Deliverables use an A4 editorial format, generous margins, restrained typographic hierarchy, reusable components and functional rather than decorative callouts. OCRF and DCL documents are provided in French and English.
+
+## 10. Backups, workspaces and history
+
+The `*_COMPLETE_PACKAGE.zip` files are the main deliverable packages. Workspace and progress archives are separate companions, except where some snapshots are already embedded in v3.
+
+### LSPR-1M
+
+`LSPR1M_Backup_WORKSPACE_A_PRIMARY.zip`, `...B_MIRROR.zip` and `...C_ARCHIVE.zip` were delivered separately. They are not inside `LSPR1M_Complete_Package.zip`.
+
+### Open Source Resilience v2
+
+A/B/C workspace archives and Stage 00/01 snapshots were delivered separately. They are not inside `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`.
+
+### Open Commons Resilience v3
+
+The Complete Package includes `workspaces/A_PRIMARY`, `B_MIRROR`, `C_ARCHIVE` and `backups/progress/` snapshots for the documented stages. Separate workspace archives and a progress-history package were also delivered.
+
+### DCL v4
+
+Separate final archives `DCL_v4_FINAL_WORKSPACE_A_PRIMARY.zip`, `DCL_v4_FINAL_WORKSPACE_B_MIRROR.zip` and `DCL_v4_FINAL_WORKSPACE_C_ARCHIVE.zip`, plus `DCL_v4_PROGRESS_HISTORY.zip`, were delivered. Stage 00, 01, 02 and 03 snapshots were retained.
+
+**Shared caveat:** separate workspace directories and archives inside the same storage environment are not geographically or administratively independent backups. For genuine resilience, move one copy to a user-controlled repository, another to an independent remote storage provider, and keep one offline copy.
+
+## 11. Validation and verification status
+
+### Archive checks
+
+The four complete archives named in this README were tested with `unzip -t` on 24 December 2026. No ZIP integrity error was detected. SHA-256 hashes are provided to identify the exact copies inspected.
+
+| Archive | SHA-256 |
+|---|---|
+| `DCL_v4_COMPLETE_PACKAGE.zip` | `f7e16d1de7fbdf024c109307294765c9e342b0e0abae544e3363bf810425fdd2` |
+| `LSPR1M_Complete_Package.zip` | `c29ce588a85e998170543a9c74738999e7bfa92bbf03fb18845be241847ebc87` |
+| `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip` | `459d858e67819fb9f27d373ec1219f7e843e285a0849ef01b0fef8c6b1037265` |
+| `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip` | `c60ba6a0f0fa7a0c1eb02e37a2fb29ded672f366efaf80fadd49be1c94306062` |
+
+These hashes identify the exact archive bytes inspected. Repacking or modifying an archive may change its digest.
+
+### Project-specific checks reported in the packages
+
+- **LSPR-1M:** PDF/DOCX renders were checked; comparison workbook and documents are included. No field pilot or proven optimal threshold.
+- **v2:** PDF/DOCX renders and tables were inspected; SHA-256 manifest included. Workbook scenarios are hypothetical, not empirically calibrated values.
+- **OCRF v3:** nine automated tests are reported for that version; workbook and visual renders were checked. No production service or real-world pilot.
+- **DCL v0.1.1:** twelve automated tests are reported; common XLSX formula errors were scanned and not found in the final check; A4 PDFs were checked; the engine, policy, simulator and workbook are recorded in the release manifest.
+
+### What has not been proven
+
+None of the four archives provides empirical proof that the model prevents monopolies in the real world. No multi-enterprise field pilot, measured false-positive rate, validating court decision, definitive local legal opinion or independent calibration of the weights is claimed. DCL is not ready for legal or commercial deployment without further work.
+
+## 12. How to use the packages
+
+### Recommended reading path
+
+1. Read this global README to understand the chronology.
+2. Read the internal README of the selected archive.
+3. Read that iteration's main report.
+4. Read the decision note, governance blueprint or function specification relevant to the question.
+5. Inspect the workbook for numerical assumptions and scenarios.
+6. Check primary sources under `sources/` or `research/`.
+7. For DCL, read the draft license and function specification before running the engine.
+
+### Running the DCL prototype
+
+Prerequisite: Python 3. From the extracted DCL `engine/` directory:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Open `engine/dcl_simulator.html` in a modern browser to use the offline simulator. Depending on the environment, some workbook features require Excel or another application compatible with XLSX formulas.
+
+**Do not connect this prototype to payment processing, a live code repository or an actual rights-revocation mechanism.** It is a reference engine and demonstration, not an operational licensing authority.
+
+## 13. Research and development priorities after DCL v0.1.1
+
+1. **Historical calibration:** reconstruct documented, anonymized cases and measure false positives, false negatives, source bias and freshness effects.
+2. **Adversarial red-team:** test coordinated reports, multi-subsidiary enterprises, outsourcing, fake mirrors, captured governance, misleading evidence and key attacks.
+3. **Enterprise identity:** define enterprise groups, control, subsidiaries, joint ventures and changes of control without arbitrarily penalizing independent entities.
+4. **Tariff and escrow:** define the base, amount, caps, period, refunds, appeals and audits before enabling paid status.
+5. **Freeze and downstream rights:** define exactly which future covered acts are frozen, how independent recipients are protected, and which copies or forks remain authorized.
+6. **Cryptographic governance:** multi-party signatures, append-only publication, policy version control, recovery keys, fork procedure and engine availability.
+7. **Data and privacy:** minimization, retention, correction, evidence access, trade-secret protection and reporting-publication rules.
+8. **Multi-jurisdiction legal review:** intellectual property, contract law, competition, data protection, commercial law and mandatory statutory rules.
+9. **External pilot:** maintainers, small businesses, large enterprises, independent experts and user representatives; publish methodology and results.
+
+## 14. Glossary
+
+- **Open Source / OSD:** license category defined by the Open Source Definition; not synonymous with every publication of source code.
+- **OSI:** Open Source Initiative, the organization maintaining the Open Source Definition and administering approval of licenses that meet its criteria.
+- **Source-available:** source code can be inspected under terms that may be more restrictive than a recognized Open Source license.
+- **Copyleft:** license mechanism requiring certain reciprocal obligations on redistribution or, for AGPL, certain network uses.
+- **LSPR-1M:** initial hypothesis for a license whose free-use rights depend on a revenue threshold.
+- **OCRF:** Open Commons Resilience Function, the v3 prototype divided into LCE, CRE and MCR.
+- **DCL:** Dynamic Commons License, a proposed license whose authorization for an enterprise changes according to a graduated suspicion score.
+- **Suspicion score:** contractual score calculated from documented and versioned indicators; not judicial proof or an official competition finding.
+- **Rebuttal burden:** proposed contractual obligation for the enterprise to provide evidence responding to indicators to regain a less restrictive or free state; it does not automatically change legal evidentiary burdens in public proceedings.
+- **Provisional paid:** DCL state not ready for practical activation until tariff, escrow, refund and audit provisions are fully defined.
+- **Freeze:** prospective restriction on covered acts by the targeted enterprise under the applicable text and law; not technical deletion of all previously distributed copies.
+
+## 15. Overall status
+
+The four archives document an evolving research and design process. The latest proposal is DCL v0.1 with policy DCL-POLICY-0.1.1. It formalizes the requested suspicion-based dynamic switching mechanism, but remains experimental.
+
+**None of the versions should be represented as a legally validated license, a proven monopoly-prevention solution or an inviolable revocation system.** The next step is independent empirical and legal validation, while preserving the actual history of all four iterations.
+
+---
+
+## Archive verification note / Note de vérification des archives
+
+This master README describes the four ZIP files by the exact filenames and SHA-256 digests listed above. If any archive is replaced, updated or recompressed, regenerate the hashes and review the file tree before reusing this README. / Ce README maître décrit les quatre ZIP selon leurs noms exacts et les empreintes SHA-256 indiquées ci-dessus. Si une archive est remplacée, mise à jour ou recompressée, recalculer les empreintes et vérifier l'arbre de fichiers avant de réutiliser ce README.
+
+---
+
 # PARTIE I — GUIDE EN FRANÇAIS
 
 ## 1. Objet de ce README global
@@ -473,437 +908,4 @@ Les quatre archives documentent une progression de recherche et de conception. L
 
 **Aucune version ne doit être présentée comme une licence juridiquement validée, une solution prouvée contre les monopoles ou un système de révocation inviolable.** La prochaine étape doit être une validation empirique et juridique indépendante, sans réécrire rétroactivement l'histoire des quatre itérations.
 
----
 
-# PART II — ENGLISH GLOBAL GUIDE
-
-## 1. Purpose of this master README
-
-This file is the common entry point for the following four archives:
-
-1. `LSPR1M_Complete_Package.zip`
-2. `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`
-3. `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip`
-4. `DCL_v4_COMPLETE_PACKAGE.zip`
-
-It explains their context, development order, research questions, changing conclusions, deliverables, file trees, prototypes, quality checks and remaining limitations.
-
-**These are not four releases of one already-stable software product.** They are four intellectual and documentary iterations in a research process that moved from a revenue-threshold license proposal, to a broad open-source resilience study, to an ecosystem-resilience function, and finally to a dynamic license whose permissions for an enterprise change according to a graduated suspicion score.
-
-The `v4` label in `DCL_v4_COMPLETE_PACKAGE.zip` identifies the fourth major project iteration. **It does not mean that the legal text is License Version 4.0.** The draft license is `DCL v0.1`; its calculation policy is `DCL-POLICY-0.1.1`.
-
-## 2. Archive inventory
-
-| Archive | Role in the research | Main contents | ZIP file entries | Approx. compressed size |
-|---|---|---|---:|---:|
-| `LSPR1M_Complete_Package.zip` | Initial revenue-threshold hypothesis | Study, LSPR-1M draft, comparison workbook, design charter | 13 | 0.54 MB |
-| `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip` | Re-examination of the underlying problem | Strategic report, decision note, anti-capture governance blueprint, workbook, sources and QA | 28 | 3.3 MB |
-| `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip` | Ecosystem-resilience function exploration (OCRF) | FR/EN reports, specifications, Python engine, XLSX simulator, workspaces and snapshots | 292 | 26 MB |
-| `DCL_v4_COMPLETE_PACKAGE.zip` | Dynamic suspicion-based license formalization | FR/EN reports, FR/EN license drafts, specifications, engine, HTML/XLSX simulators, policy and QA | 43 | 0.86 MB |
-
-File counts refer to file entries in the inspected archives on 24 December 2026. Compressed sizes are approximate.
-
-## 3. Shared context and research problem
-
-An open project can provide an enterprise with code, contributions, tools, libraries, formats and an ecosystem. The enterprise may then become commercially successful. The problem is not success itself; it is whether collective dependence can be converted into exclusionary control: user lock-in, incompatibility, access restrictions, governance capture, obstruction of forks, control over community assets or asymmetric value extraction.
-
-The ship metaphor became a guiding idea: the open ecosystem is the sea, and enterprises are ships that may grow and prosper. The risk is not size by itself. The risk is that an enterprise fills its hold with dependencies and barriers until the commons becomes less free, less portable or less viable for everyone else.
-
-The research question consequently became more specific: **can an enterprise's free-use authorization depend on its conduct, and can that authorization change automatically as suspicion indicators appear or are rebutted?** This is the central question of DCL v0.1. Earlier packages document the hypotheses and models that led to it.
-
-## 4. Development chronology
-
-> This chronology describes the logical order of the research iterations and project stages. All four archive families carry the reference date 24 December 2026; changelogs and snapshots preserve milestone order, but they are not a second-by-second timestamped audit trail.
-
-### Iteration 1 — LSPR-1M: the initial revenue-threshold hypothesis
-
-**Archive:** `LSPR1M_Complete_Package.zip`  
-**Internal folder:** `LSPR1M_Project/`  
-**Question:** can a license allow free commercial use below a revenue threshold and require a separate commercial license above it?
-
-The USD 1 million threshold was an initial proposal, not a research finding. The report treated it as a hypothesis to compare with alternatives and to test against corporate groups, startups, subsidiaries and avoidance risks.
-
-**Conclusion:** a revenue-based restriction may be a commercial contract mechanism, but it should not be presented as a recognized Open Source license without addressing user-discrimination requirements. No evidence established USD 1 million as the optimal threshold. The initial study therefore did not endorse that amount as an economic truth.
-
-**Contribution:** framing of economic capture, initial legal/commercial analysis, a threshold-license draft, a comparison workbook and the collection's editorial identity.
-
-### Iteration 2 — Open Source Resilience v2.0: start from the problem, not the threshold
-
-**Archive:** `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`  
-**Internal folder:** `Open_Source_Resilience_Study_v2/`  
-**Question:** what combination of licenses, governance and market mechanisms best reduces capture without assuming that a financial threshold is the right answer?
-
-This iteration removes USD 1 million as a premise. It compares permissive licenses, copyleft, source-available models, independent governance, trademarks, portability, maintainer funding and competition-law limits.
-
-**Conclusion:** no license or revenue threshold can prevent monopoly by itself. The report recommends a layered resilience architecture, choosing licenses per component (for example Apache-2.0, GPL-3.0, AGPL-3.0 or MPL-2.0 depending on the use case), and adding governance, interoperability, funding and forkability. This is a risk-reduction framework, not a proven guarantee against monopoly.
-
-**Contribution:** broader license and market study, decision note, anti-capture governance blueprint, editorial design system and decision matrix.
-
-### Iteration 3 — Open Commons Resilience v3.0: explore a public ecosystem-resilience function
-
-**Archive:** `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip`  
-**Internal folder:** `Open_Commons_Resilience_v3/`  
-**Prototype:** Open Commons Resilience Function (OCRF)  
-**Question:** can a public, deterministic and auditable function track license compliance, commons capture and potentially anticompetitive conduct?
-
-This iteration explored three separate tracks:
-
-- **LCE — License Compliance Engine:** license obligations and recipient-specific compliance status;
-- **CRE — Commons Resilience Engine:** project continuity, concentration of keys and repositories, portability, forks and dependencies;
-- **MCR — Market Conduct Review:** indicators referred to human competition-law review.
-
-**Important historical clarification:** OCRF v3 did not implement the suspicion-score-based automatic switch from free authorization to paid or frozen status for a specific enterprise. It separated the three issues into distinct tracks. This was a more cautious resilience exploration, but it did not yet implement the exact mechanism later reaffirmed by the user. This divergence is preserved here rather than hidden.
-
-**Conclusion:** a function cannot honestly be called inviolable: its inputs, identities, keys, sources, upgrades and governance can be captured. The proposed target was a verifiable, versioned, signed and contestable function. The documented OCRF v3 prototype passed nine automated tests.
-
-**Contribution:** bilingual reports, decision briefs, function specifications, design systems, Python OCRF engine, XLSX simulator, three workspaces, progress snapshots and extensive visual QA renders.
-
-### Iteration 4 — Dynamic Commons License v0.1: formalize the exact switching mechanism
-
-**Archive:** `DCL_v4_COMPLETE_PACKAGE.zip`  
-**Project:** Dynamic Commons License (DCL)  
-**Policy:** `DCL-POLICY-0.1.1`  
-**Question:** can a public function calculate a suspicion level and automatically change an enterprise's authorization from free use to graduated restrictions, then provisional paid status or freeze, requiring the enterprise to rebut the indicators to regain free use?
-
-This iteration makes the dynamic switching mechanism the central subject. It does not silently replace that mechanism with ordinary auditing, a foundation, a conventional compliance process or competition law alone.
-
-**Provisional conclusion:** DCL v0.1 specifies a conditional state-based license. The score is a provisional contractual trigger, not a finding of guilt. The model, weights, thresholds and procedures remain experimental and require legal review, calibration and a real pilot.
-
-**Contribution:** full French and English reports, French and English draft licenses, function specifications, Python engine, offline HTML simulator, XLSX workbook, versioned JSON policy, hash manifest, automated tests and QA reports.
-
-## 5. Comparison of the four iterations
-
-| Dimension | LSPR-1M | Open Source Resilience v2 | Open Commons Resilience v3 / OCRF | DCL v4 / DCL v0.1 |
-|---|---|---|---|---|
-| Main subject | Commercial restriction above a revenue threshold | Overall resilience of open software | Ecosystem-resilience function and review | Dynamic change of an enterprise's permissions |
-| Trigger | Proposed revenue threshold | Architecture and governance measures | Separate compliance, resilience or market indicators | Evolving suspicion score |
-| License effect | Commercial license above the proposed threshold | No universal automatic switch proposed | No OCRF suspicion-score-based paid switch | Graduated restrictions, provisional paid or freeze |
-| Enterprise-specific | Primarily economic category | No single switching mechanism | Separate tracks | Yes, for the scored enterprise/group |
-| Response burden | Revenue definitions and declarations | Audit and governance recommendations | Track-specific procedures | Contractual rebuttal burden for indicators |
-| Software prototype | Scenario workbook | Decision matrix | OCRF Python + XLSX | DCL Python + HTML + XLSX |
-| Status | Analyzed hypothesis | Strategic recommendation | Resilience prototype | Experimental dynamic license draft |
-
-## 6. Archive contents and file trees
-
-### 6.1 `LSPR1M_Complete_Package.zip`
-
-**Internal root:** `LSPR1M_Project/`  
-**Nature:** compact initial research dossier.  
-**ZIP contents:** 13 files.
-
-```text
-LSPR1M_Complete_Package.zip
-└── LSPR1M_Project/
-    ├── README.md
-    ├── CHANGELOG.md
-    ├── build_report.py
-    ├── build_design_guide.py
-    ├── sources/registre_sources.md
-    └── deliverables/
-        ├── Charte_Graphique_Editoriale_LSPR1M_v1.0.pdf
-        ├── Charte_Graphique_Editoriale_LSPR1M_v1.0.docx
-        ├── Etude_Licence_Seuil_1M_USD_v1.0.pdf
-        ├── Etude_Licence_Seuil_1M_USD_v1.0.docx
-        ├── Projet_Licence_LSPR-1M_v0.1_FR.pdf
-        ├── Projet_Licence_LSPR-1M_v0.1_FR.docx
-        ├── Projet_Licence_LSPR-1M_v0.1_FR.md
-        └── Comparatif_Licences_Scenarios_LSPR1M.xlsx
-```
-
-**Start here:** `LSPR1M_Project/README.md`, then the study PDF and comparison workbook.
-
-**Deliverable roles:** the report evaluates the threshold idea; the LSPR-1M v0.1 text is a discussion draft, not a validated license; the workbook compares licenses and scenarios; the design charter defines the editorial identity; the source register records research references.
-
-**Package limit:** this complete ZIP does not include the three LSPR workspace backup archives. Those were delivered separately and are not inside `LSPR1M_Project/` in this package.
-
-### 6.2 `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`
-
-**Internal root:** `Open_Source_Resilience_Study_v2/`  
-**Nature:** strategic study rebuilt from the underlying problem.  
-**ZIP contents:** 28 files.
-
-```text
-Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip
-└── Open_Source_Resilience_Study_v2/
-    ├── README.md
-    ├── CHANGELOG.md
-    ├── MANIFEST_SHA256.md
-    ├── build_documents.py
-    ├── deliverables/
-    │   ├── Rapport_Open_Source_Resilience_v2.0.pdf/.docx/.md
-    │   ├── Note_de_decision_v2.0.pdf/.docx/.md
-    │   ├── Blueprint_Gouvernance_Anti_Capture_v2.0.pdf/.docx/.md
-    │   ├── Design_System_Open_Source_Resilience_v2.0.pdf/.docx/.md
-    │   └── Matrice_Decision_Open_Source_Resilience_v2.0.xlsx
-    ├── research/verified_evidence.md
-    ├── analysis/decision_logic.md
-    ├── design/
-    │   ├── Design_System_Open_Source_Resilience_v2.0.md
-    │   └── reference_style.docx
-    └── qa/deliverable_contacts/ (visual QA contact sheets)
-```
-
-**Start here:** `README.md`, then the main report PDF, decision note and decision matrix.
-
-**Deliverable roles:** the report compares options and recommends an architecture; the note summarizes decisions; the blueprint addresses anti-capture governance; the design system defines editorial rules; the matrix supports comparisons and scenarios; `verified_evidence.md` and `decision_logic.md` document the evidence and decision logic; `qa/` contains visual review previews.
-
-**Package limit:** v2 A/B/C workspace backup archives were emitted separately and are not embedded in this 28-file complete ZIP.
-
-### 6.3 `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip`
-
-**Internal root:** `Open_Commons_Resilience_v3/`  
-**Nature:** bilingual study and OCRF prototype.  
-**ZIP contents:** 292 file entries, including PNG previews, QA renders, snapshots and workspace copies. The larger size mainly reflects retained visual QA and history, not just reading deliverables.
-
-```text
-Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip
-└── Open_Commons_Resilience_v3/
-    ├── README_FR_EN.md
-    ├── PROJECT_CHARTER.md
-    ├── CHANGELOG.md
-    ├── IMPLEMENTATION_STATUS_FR_EN.md
-    ├── MANIFEST_SHA256.md
-    ├── build_documents.py
-    ├── build_design_en.py
-    ├── stages/
-    │   ├── STAGE_00_CHARTER.md
-    │   ├── STAGE_01_RESEARCH.md
-    │   ├── STAGE_02_FUNCTION_PROTOTYPE.md
-    │   ├── STAGE_03_FINAL_QA.md
-    │   └── stage02_workspace_A/ ... stage02_workspace_C/
-    ├── deliverables/
-    │   ├── Rapport_Open_Commons_Resilience_FR_v3.0.pdf/.docx
-    │   ├── Report_Open_Commons_Resilience_EN_v3.0.pdf/.docx
-    │   ├── Note_Decision_OCRF_FR_v3.0.pdf/.docx
-    │   ├── Decision_Brief_OCRF_EN_v3.0.pdf/.docx
-    │   ├── Specification_OCRF_FR_v3.0.pdf/.docx
-    │   ├── Specification_OCRF_EN_v3.0.pdf/.docx
-    │   ├── Design_System_Open_Commons_Resilience_v3.0.pdf/.docx
-    │   ├── Design_System_Open_Commons_Resilience_EN_v3.0.pdf/.docx
-    │   └── OCRF_Dynamic_Resilience_Simulator_v3.0.xlsx
-    ├── engine/
-    │   ├── ocrf.py
-    │   ├── policy/ocrf_policy_v0.1.0.json
-    │   ├── example_snapshot.json
-    │   ├── README_FR_EN.md
-    │   └── tests/test_ocrf.py
-    ├── research/SOURCE_REGISTER.md
-    ├── workspaces/
-    │   ├── A_PRIMARY/
-    │   ├── B_MIRROR/
-    │   └── C_ARCHIVE/
-    ├── backups/progress/ (Stage 00, 01 and 02 snapshots for A/B/C)
-    └── qa/ (PDF/DOCX renders, contact sheets and simulator previews)
-```
-
-**Start here:** `README_FR_EN.md`, `stages/STAGE_00_CHARTER.md`, `stages/STAGE_01_RESEARCH.md`, and the French/English reports.
-
-**Workspace roles:** `A_PRIMARY`, `B_MIRROR` and `C_ARCHIVE` contain the corresponding working copies. `backups/progress/` holds earlier stage snapshots. `stage02_workspace_A/B/C` are working copies associated with the Stage 02 prototype.
-
-**Package limit:** OCRF is not DCL. It does not switch an enterprise's license from free to paid or frozen on a suspicion score. It separates LCE, CRE and MCR tracks. It is an important intermediate exploration, but not the DCL v4 mechanism.
-
-### 6.4 `DCL_v4_COMPLETE_PACKAGE.zip`
-
-**Internal structure:** project files at ZIP root, without one enclosing project folder.  
-**Nature:** bilingual dynamic-license proposal and suspicion-function prototype.  
-**ZIP contents:** 43 files.
-
-```text
-DCL_v4_COMPLETE_PACKAGE.zip
-├── README_FR_EN.md
-├── PROJECT_CHARTER_FR_EN.md
-├── CHANGELOG.md
-├── IMPLEMENTATION_STATUS_FR_EN.md
-├── MANIFEST_SHA256.md
-├── build_docs.py
-├── make_reference_doc.py
-├── reference.docx
-├── deliverables/
-│   ├── Rapport_DCL_FR_v0.1.pdf/.docx
-│   ├── Report_DCL_EN_v0.1.pdf/.docx
-│   ├── DCL_License_Draft_FR_v0.1.pdf/.docx/.md
-│   ├── DCL_License_Draft_EN_v0.1.pdf/.docx/.md
-│   ├── Specification_Fonction_DCL_FR_v0.1.pdf/.docx/.md
-│   ├── DCL_Function_Spec_EN_v0.1.pdf/.docx/.md
-│   ├── Design_System_DCL_FR_EN_v0.1.pdf/.docx/.md
-│   └── DCL_Risk_State_Simulator_v0.1.xlsx
-├── engine/
-│   ├── dcl.py
-│   ├── dcl_simulator.html
-│   ├── README_FR_EN.md
-│   ├── DCL_RELEASE_MANIFEST.json
-│   ├── policy/dcl_policy_v0.1.1.json
-│   └── tests/test_dcl.py
-├── research/
-│   ├── RESEARCH_BASELINE_FR_EN.md
-│   ├── Rapport_DCL_FR_v0.1.md
-│   └── Report_DCL_EN_v0.1.md
-├── sources/SOURCE_REGISTER_FR_EN.md
-└── qa/release/
-    ├── FINAL_QUALITY_REPORT_FR_EN.md
-    ├── PDF_A4_CHECK.txt
-    ├── UNIT_TESTS.txt
-    ├── XLSX_ARCHIVE_CHECK.txt
-    └── DCL_RELEASE_MANIFEST.json
-```
-
-**Start here:** `README_FR_EN.md`, `PROJECT_CHARTER_FR_EN.md`, both main reports, both license drafts and `engine/README_FR_EN.md`.
-
-**DCL v0.1.1 reference states:**
-
-| Score | State | Reference effect |
-|---:|---|---|
-| Exactly 0 | `FREE` | Free use |
-| > 0 to < 20 | `LIGHT_RESTRICTION` | Light restriction for any positive suspicion |
-| 20 to < 40 | `MEDIUM_RESTRICTION` | Medium restriction |
-| 40 to < 60 | `STRONG_RESTRICTION` | Strong restriction |
-| 60 to < 80 | `PROVISIONAL_PAID` | Provisional paid authorization |
-| 80 to 100 | `FROZEN` | Freeze of future covered acts by the targeted enterprise |
-
-The policy contains seven indicator families with provisional weights: enclosure/lock-in (22), anti-fork/compatibility obstruction (18), asymmetric extraction (16), governance capture (14), retaliation/exclusion (12), transparency obstruction (10), and systemic dependency (8). Source reliability, freshness (180-day half-life), recurrence and impact modify the signal. Company size, revenue and success are not direct inputs. One unverified allegation alone cannot trigger paid or frozen status. An accepted rebuttal removes the relevant indicator; failure to respond within the contractual period adds a separate transparency-obstruction signal.
-
-**Package limit:** DCL v0.1 and policy DCL-POLICY-0.1.1 are experimental. A complete commercial tariff, financial escrow, refunds, real corporate-group identity registry, multi-party signatures, deployed append-only public log, independent oracle service and production integrations are not implemented. Final A/B/C workspaces and progressive snapshots were delivered as separate companion archives, not inside the 43-file Complete Package; see Section 10.
-
-## 7. What actually changed between OCRF v3 and DCL v4
-
-These two prototypes must not be merged under one name:
-
-- **OCRF v3** is a three-track ecosystem-resilience engine. It classifies signals, triggers reviews or continuity measures, and does not let an algorithm alone make a monopoly finding or terminate copyright rights. It does not grant an enterprise paid or frozen status based on a suspicion score.
-- **DCL v4** was built specifically to formalize that switching mechanism. The suspicion score is the contractual trigger; states are graduated; the transition to `PROVISIONAL_PAID` or `FROZEN` is designed not to wait for a final legal judgment; the enterprise bears a contractual rebuttal burden to regain free use.
-
-DCL does not eliminate the difficulties identified in OCRF. It carries them forward as limitations, safeguards and implementation work: source quality, identity errors, false positives, strategic reporting, capture of the function, downstream rights, privacy, competition law, proportionality and jurisdictional enforcement.
-
-## 8. Legal, conceptual and technical distinctions
-
-1. **Open Source and economic justice are not synonyms.** OSI criteria define a license category; they are not, by themselves, a complete theory of economic justice. Conversely, a conditional license can be a commercial or contractual choice without being a recognized Open Source license.
-2. **Contractual suspicion is not judicial proof.** DCL provides provisional contractual consequences before a final finding. The score is not proof of antitrust infringement or a legal verdict of guilt.
-3. **A contractual rebuttal burden does not rewrite public law.** An enterprise may have to provide evidence to retain free authorization, but a license cannot change mandatory evidentiary burdens that apply to a public authority or court.
-4. **Paid status must be fully specified before deployment.** A calculation base, tariff, possible caps, effective date, escrow, refunds and audit rules are required. The current version is not ready to receive payments.
-5. **A freeze does not erase distributed copies.** It concerns future covered acts by the identified enterprise, within the applicable text and law. It does not automatically erase independent downstream recipients' rights.
-6. **A hash is not inviolability.** SHA-256 detects a change if the reference digest is retained independently. It does not prove indicator truth, protect a signing key by itself or replace a multi-party public log.
-7. **A software test does not validate the social model.** Tests verify that code applies configured rules; they do not establish that weights are fair, the score predicts abuse, or the license is enforceable in every jurisdiction.
-
-## 9. Shared editorial identity
-
-The project iterations use the same institutional editorial direction, adapted slightly to content:
-
-| Color | HEX | Role |
-|---|---|---|
-| Midnight Navy | `#12243A` | Structure, expertise, headings |
-| Digital Teal | `#0B817B` | Institutional accent and structural cues |
-| Soft Mint | `#E3F1EE` | Explanatory and secondary surfaces |
-| Alert Coral | `#D96557` | Alerts and critical items |
-| Signal Amber | `#E9B75C` | Caution and review states |
-| Paper White | `#F5F6F7` | Main background and reading comfort |
-
-Deliverables use an A4 editorial format, generous margins, restrained typographic hierarchy, reusable components and functional rather than decorative callouts. OCRF and DCL documents are provided in French and English.
-
-## 10. Backups, workspaces and history
-
-The `*_COMPLETE_PACKAGE.zip` files are the main deliverable packages. Workspace and progress archives are separate companions, except where some snapshots are already embedded in v3.
-
-### LSPR-1M
-
-`LSPR1M_Backup_WORKSPACE_A_PRIMARY.zip`, `...B_MIRROR.zip` and `...C_ARCHIVE.zip` were delivered separately. They are not inside `LSPR1M_Complete_Package.zip`.
-
-### Open Source Resilience v2
-
-A/B/C workspace archives and Stage 00/01 snapshots were delivered separately. They are not inside `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip`.
-
-### Open Commons Resilience v3
-
-The Complete Package includes `workspaces/A_PRIMARY`, `B_MIRROR`, `C_ARCHIVE` and `backups/progress/` snapshots for the documented stages. Separate workspace archives and a progress-history package were also delivered.
-
-### DCL v4
-
-Separate final archives `DCL_v4_FINAL_WORKSPACE_A_PRIMARY.zip`, `DCL_v4_FINAL_WORKSPACE_B_MIRROR.zip` and `DCL_v4_FINAL_WORKSPACE_C_ARCHIVE.zip`, plus `DCL_v4_PROGRESS_HISTORY.zip`, were delivered. Stage 00, 01, 02 and 03 snapshots were retained.
-
-**Shared caveat:** separate workspace directories and archives inside the same storage environment are not geographically or administratively independent backups. For genuine resilience, move one copy to a user-controlled repository, another to an independent remote storage provider, and keep one offline copy.
-
-## 11. Validation and verification status
-
-### Archive checks
-
-The four complete archives named in this README were tested with `unzip -t` on 24 December 2026. No ZIP integrity error was detected. SHA-256 hashes are provided to identify the exact copies inspected.
-
-| Archive | SHA-256 |
-|---|---|
-| `DCL_v4_COMPLETE_PACKAGE.zip` | `f7e16d1de7fbdf024c109307294765c9e342b0e0abae544e3363bf810425fdd2` |
-| `LSPR1M_Complete_Package.zip` | `c29ce588a85e998170543a9c74738999e7bfa92bbf03fb18845be241847ebc87` |
-| `Open_Commons_Resilience_v3_COMPLETE_PACKAGE.zip` | `459d858e67819fb9f27d373ec1219f7e843e285a0849ef01b0fef8c6b1037265` |
-| `Open_Source_Resilience_v2_COMPLETE_PACKAGE.zip` | `c60ba6a0f0fa7a0c1eb02e37a2fb29ded672f366efaf80fadd49be1c94306062` |
-
-These hashes identify the exact archive bytes inspected. Repacking or modifying an archive may change its digest.
-
-### Project-specific checks reported in the packages
-
-- **LSPR-1M:** PDF/DOCX renders were checked; comparison workbook and documents are included. No field pilot or proven optimal threshold.
-- **v2:** PDF/DOCX renders and tables were inspected; SHA-256 manifest included. Workbook scenarios are hypothetical, not empirically calibrated values.
-- **OCRF v3:** nine automated tests are reported for that version; workbook and visual renders were checked. No production service or real-world pilot.
-- **DCL v0.1.1:** twelve automated tests are reported; common XLSX formula errors were scanned and not found in the final check; A4 PDFs were checked; the engine, policy, simulator and workbook are recorded in the release manifest.
-
-### What has not been proven
-
-None of the four archives provides empirical proof that the model prevents monopolies in the real world. No multi-enterprise field pilot, measured false-positive rate, validating court decision, definitive local legal opinion or independent calibration of the weights is claimed. DCL is not ready for legal or commercial deployment without further work.
-
-## 12. How to use the packages
-
-### Recommended reading path
-
-1. Read this global README to understand the chronology.
-2. Read the internal README of the selected archive.
-3. Read that iteration's main report.
-4. Read the decision note, governance blueprint or function specification relevant to the question.
-5. Inspect the workbook for numerical assumptions and scenarios.
-6. Check primary sources under `sources/` or `research/`.
-7. For DCL, read the draft license and function specification before running the engine.
-
-### Running the DCL prototype
-
-Prerequisite: Python 3. From the extracted DCL `engine/` directory:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-Open `engine/dcl_simulator.html` in a modern browser to use the offline simulator. Depending on the environment, some workbook features require Excel or another application compatible with XLSX formulas.
-
-**Do not connect this prototype to payment processing, a live code repository or an actual rights-revocation mechanism.** It is a reference engine and demonstration, not an operational licensing authority.
-
-## 13. Research and development priorities after DCL v0.1.1
-
-1. **Historical calibration:** reconstruct documented, anonymized cases and measure false positives, false negatives, source bias and freshness effects.
-2. **Adversarial red-team:** test coordinated reports, multi-subsidiary enterprises, outsourcing, fake mirrors, captured governance, misleading evidence and key attacks.
-3. **Enterprise identity:** define enterprise groups, control, subsidiaries, joint ventures and changes of control without arbitrarily penalizing independent entities.
-4. **Tariff and escrow:** define the base, amount, caps, period, refunds, appeals and audits before enabling paid status.
-5. **Freeze and downstream rights:** define exactly which future covered acts are frozen, how independent recipients are protected, and which copies or forks remain authorized.
-6. **Cryptographic governance:** multi-party signatures, append-only publication, policy version control, recovery keys, fork procedure and engine availability.
-7. **Data and privacy:** minimization, retention, correction, evidence access, trade-secret protection and reporting-publication rules.
-8. **Multi-jurisdiction legal review:** intellectual property, contract law, competition, data protection, commercial law and mandatory statutory rules.
-9. **External pilot:** maintainers, small businesses, large enterprises, independent experts and user representatives; publish methodology and results.
-
-## 14. Glossary
-
-- **Open Source / OSD:** license category defined by the Open Source Definition; not synonymous with every publication of source code.
-- **OSI:** Open Source Initiative, the organization maintaining the Open Source Definition and administering approval of licenses that meet its criteria.
-- **Source-available:** source code can be inspected under terms that may be more restrictive than a recognized Open Source license.
-- **Copyleft:** license mechanism requiring certain reciprocal obligations on redistribution or, for AGPL, certain network uses.
-- **LSPR-1M:** initial hypothesis for a license whose free-use rights depend on a revenue threshold.
-- **OCRF:** Open Commons Resilience Function, the v3 prototype divided into LCE, CRE and MCR.
-- **DCL:** Dynamic Commons License, a proposed license whose authorization for an enterprise changes according to a graduated suspicion score.
-- **Suspicion score:** contractual score calculated from documented and versioned indicators; not judicial proof or an official competition finding.
-- **Rebuttal burden:** proposed contractual obligation for the enterprise to provide evidence responding to indicators to regain a less restrictive or free state; it does not automatically change legal evidentiary burdens in public proceedings.
-- **Provisional paid:** DCL state not ready for practical activation until tariff, escrow, refund and audit provisions are fully defined.
-- **Freeze:** prospective restriction on covered acts by the targeted enterprise under the applicable text and law; not technical deletion of all previously distributed copies.
-
-## 15. Overall status
-
-The four archives document an evolving research and design process. The latest proposal is DCL v0.1 with policy DCL-POLICY-0.1.1. It formalizes the requested suspicion-based dynamic switching mechanism, but remains experimental.
-
-**None of the versions should be represented as a legally validated license, a proven monopoly-prevention solution or an inviolable revocation system.** The next step is independent empirical and legal validation, while preserving the actual history of all four iterations.
-
----
-
-## Archive verification note / Note de vérification des archives
-
-This master README describes the four ZIP files by the exact filenames and SHA-256 digests listed above. If any archive is replaced, updated or recompressed, regenerate the hashes and review the file tree before reusing this README. / Ce README maître décrit les quatre ZIP selon leurs noms exacts et les empreintes SHA-256 indiquées ci-dessus. Si une archive est remplacée, mise à jour ou recompressée, recalculer les empreintes et vérifier l'arbre de fichiers avant de réutiliser ce README.
