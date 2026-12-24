@@ -3,9 +3,9 @@
 
 **Master Archive of the Four Research and Design Archives**  
 **Master index for the four research and design archives**  
-**Reference date / Date de référence :** December 24, 2026 / 24 décembre.   
-**Languages / Langues :** English  & Français. 
-**Overall status / Statut global:** Research, prototypes, and draft licenses — no legal validation or real-world testing is claimed.
+**Reference date / Date de référence : December 24, 2026 / 24 décembre. **   
+**Languages / Langues : English  & Français **
+**Overall status / Statut global: Research, prototypes, and draft licenses — no legal validation or real-world testing is claimed**
 
 ---
 
