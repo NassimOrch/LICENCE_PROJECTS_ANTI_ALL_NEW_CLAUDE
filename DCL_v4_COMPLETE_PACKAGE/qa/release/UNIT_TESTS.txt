@@ -1,0 +1,17 @@
+test_accepted_rebuttal_removes_indicator (test_dcl.DCLTests.test_accepted_rebuttal_removes_indicator) ... ok
+test_active_signal_cannot_underflow_back_to_free (test_dcl.DCLTests.test_active_signal_cannot_underflow_back_to_free) ... ok
+test_clean_company_stays_free (test_dcl.DCLTests.test_clean_company_stays_free) ... ok
+test_company_size_is_not_an_indicator (test_dcl.DCLTests.test_company_size_is_not_an_indicator) ... ok
+test_downstream_protection_is_explicit_for_frozen_state (test_dcl.DCLTests.test_downstream_protection_is_explicit_for_frozen_state) ... ok
+test_nonresponse_adds_transparency_signal (test_dcl.DCLTests.test_nonresponse_adds_transparency_signal) ... ok
+test_old_signals_decay (test_dcl.DCLTests.test_old_signals_decay) ... ok
+test_policy_hash_is_stable (test_dcl.DCLTests.test_policy_hash_is_stable) ... ok
+test_repeated_multi_domain_signals_raise_state (test_dcl.DCLTests.test_repeated_multi_domain_signals_raise_state) ... ok
+test_single_unverified_tip_cannot_force_paid_or_freeze (test_dcl.DCLTests.test_single_unverified_tip_cannot_force_paid_or_freeze) ... ok
+test_state_threshold_boundaries (test_dcl.DCLTests.test_state_threshold_boundaries) ... ok
+test_tiny_positive_signal_cannot_round_back_to_free (test_dcl.DCLTests.test_tiny_positive_signal_cannot_round_back_to_free) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

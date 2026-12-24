@@ -1,0 +1,28 @@
+{
+  "policy_id": "OCRF-0.1.0-PILOT",
+  "effective_date": "2026-12-24",
+  "status": "pilot_parameters_not_legal_or_scientific_constants",
+  "license_engine": {
+    "automatic_termination": false,
+    "requires_human_reviewed_legal_facts": true,
+    "termination_scope": "recipient_specific_under_governing_license_and_applicable_law",
+    "downstream_rights": "preserved_as_required_by_governing_license_and_law",
+    "cure_and_reinstatement": "follow_governing_license_and_applicable_law"
+  },
+  "resilience_engine": {
+    "top_employer_share_alert": 0.5,
+    "bus_factor_alert_at_or_below": 2,
+    "minimum_independent_release_paths": 2,
+    "alert_effect": "audit_or_contingency_workflow_only_no_license_sanction"
+  },
+  "market_conduct_review": {
+    "automatic_abuse_finding": false,
+    "effect": "human_competition_law_review_only"
+  },
+  "governance": {
+    "policy_changes": "public_diff_versioned_non_retroactive_multi_stakeholder_review",
+    "appeal": "required",
+    "central_phone_home": false,
+    "engine_must_be_forkable": true
+  }
+}

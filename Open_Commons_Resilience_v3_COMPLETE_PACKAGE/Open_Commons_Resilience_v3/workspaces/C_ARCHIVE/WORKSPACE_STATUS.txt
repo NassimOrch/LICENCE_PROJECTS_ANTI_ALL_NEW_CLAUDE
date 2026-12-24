@@ -1,0 +1,5 @@
+FINAL WORKSPACE: C_ARCHIVE
+Project: Open Commons Resilience v3.0
+Snapshot date: 2026-12-24
+All final bilingual deliverables, reference engine, test suite, policy, research register, and QA preview included.
+This folder is a separate workspace copy, but shares the same underlying storage environment as the other copies.

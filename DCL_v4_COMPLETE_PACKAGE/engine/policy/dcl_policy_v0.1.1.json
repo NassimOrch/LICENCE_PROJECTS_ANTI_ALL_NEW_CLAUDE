@@ -1,0 +1,65 @@
+{
+  "policy_version": "DCL-POLICY-0.1.1",
+  "purpose": "Provisional, entity-specific suspicion-responsive license state machine",
+  "weights": {
+    "enclosure_lock_in": 22,
+    "anti_fork_compatibility": 18,
+    "asymmetric_extraction": 16,
+    "governance_capture": 14,
+    "retaliation_exclusion": 12,
+    "transparency_obstruction": 10,
+    "systemic_dependency": 8
+  },
+  "source_reliability": {
+    "public_artifact": 1.0,
+    "independent_reproduction": 0.9,
+    "corroborated_report": 0.7,
+    "single_source_report": 0.4,
+    "unverified_tip": 0.2
+  },
+  "freshness_half_life_days": 180,
+  "recurrence_factor": "min(1.45, 1 + 0.15 * (recurrences - 1))",
+  "impact_factor_range": [
+    0.8,
+    1.25
+  ],
+  "state_thresholds": {
+    "FREE": {
+      "min_inclusive": 0,
+      "max_inclusive": 0
+    },
+    "LIGHT_RESTRICTION": {
+      "min_exclusive": 0,
+      "max_exclusive": 20
+    },
+    "MEDIUM_RESTRICTION": {
+      "min_inclusive": 20,
+      "max_exclusive": 40
+    },
+    "STRONG_RESTRICTION": {
+      "min_inclusive": 40,
+      "max_exclusive": 60
+    },
+    "PROVISIONAL_PAID": {
+      "min_inclusive": 60,
+      "max_exclusive": 80
+    },
+    "FROZEN": {
+      "min_inclusive": 80,
+      "max_inclusive": 100
+    }
+  },
+  "important_limits": [
+    "The score is a contractual risk trigger, not a finding of legal guilt or antitrust infringement.",
+    "Company size, revenue and success are not direct score inputs.",
+    "A single unverified tip may trigger only the lightest restriction; it cannot alone trigger paid or frozen status.",
+    "Accepted rebuttals remove the corresponding indicator from the score.",
+    "Non-response after a contractual deadline adds a separate transparency-obstruction signal.",
+    "Only the identified enterprise group is affected; downstream grants are not automatically terminated.",
+    "This policy is provisional and requires pilot calibration; no real-world validation is claimed."
+  ],
+  "policy_sha256": "eb3d9f597ca730092aeee08e5e79a105c99aacda4037fd9e8edf309cac539fc6",
+  "decision_rule": "No final legal finding is required before a provisional contractual state transition. Zero suspicion alone remains free; any positive raw score triggers at least a light restriction, including a score below display precision. The enterprise must rebut recorded indicators to regain a lower-restriction or free state.",
+  "minimum_positive_score": 0.01,
+  "rounding_rule": "If any active non-rebutted indicator remains, a numeric rounding or floating-point underflow result of 0.00 is floored to 0.01. Exactly zero is reserved for no active indicators or accepted rebuttals."
+}

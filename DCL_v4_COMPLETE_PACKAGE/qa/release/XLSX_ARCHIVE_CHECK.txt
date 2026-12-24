@@ -1,0 +1,7 @@
+Workbook verified with artifact_tool import_xlsx.
+Sheets: Dashboard, Indicators, Policy, Scenarios, Legacy Fee Schedule (do not use), Sources, Fee Schedule.
+Dashboard example: score 64.5453 -> PROVISIONAL_PAID.
+Scenario checks: clean company score 0 -> FREE; single unverified tip score 4.4 -> LIGHT_RESTRICTION; multi-domain capture score 64.74 -> PROVISIONAL_PAID; severe multi-domain score 100 -> FROZEN; accepted rebuttal returns score 0 -> FREE; 1,400-day positive indicator floors to 0.01 -> LIGHT_RESTRICTION.
+The Dashboard formula counts active, non-accepted indicators and applies the 0.01 minimum-positive floor; only no active indicators / accepted rebuttals can return exact zero.
+Formula error scan: zero matches for #REF!, #DIV/0!, #VALUE!, #NAME?, #N/A.
+The workbook is a simulation artifact; it is not evidence that the score has been empirically calibrated.

@@ -1,0 +1,50 @@
+{
+  "release": "DCL v0.1 research prototype",
+  "policy_version": "DCL-POLICY-0.1.1",
+  "policy_sha256": "eb3d9f597ca730092aeee08e5e79a105c99aacda4037fd9e8edf309cac539fc6",
+  "artifacts": {
+    "engine/dcl.py": {
+      "sha256": "ec7a51dbc129e278fb67fbffc6e8510934eb676fba01cc03b9616e216bdf5907",
+      "role": "Python reference implementation"
+    },
+    "engine/dcl_simulator.html": {
+      "sha256": "dc535056499e5341f51eedd0a847c9727eed68a97f94ec2f0e8a57c9c70ac313",
+      "role": "Offline browser simulator"
+    },
+    "engine/policy/dcl_policy_v0.1.1.json": {
+      "sha256": "4d6d2aa9a5a14707bb12aa04fb623e3578bb54d5a778603125baa7009cf17f5d",
+      "role": "Versioned policy and weights"
+    },
+    "deliverables/DCL_Risk_State_Simulator_v0.1.xlsx": {
+      "sha256": "627b409707e1ec1fd6dd93318dd208b3ec204927b4da6bc45b3dc8a4a9f903fa",
+      "role": "Formula-driven simulation workbook"
+    }
+  },
+  "states": [
+    {
+      "score": "exactly 0",
+      "state": "FREE"
+    },
+    {
+      "score": "greater than 0 and below 20",
+      "state": "LIGHT_RESTRICTION"
+    },
+    {
+      "score": "20 to below 40",
+      "state": "MEDIUM_RESTRICTION"
+    },
+    {
+      "score": "40 to below 60",
+      "state": "STRONG_RESTRICTION"
+    },
+    {
+      "score": "60 to below 80",
+      "state": "PROVISIONAL_PAID"
+    },
+    {
+      "score": "80 to 100",
+      "state": "FROZEN"
+    }
+  ],
+  "integrity_note": "SHA-256 digests identify exact published file bytes and detect later changes when compared with an independently retained manifest. This manifest is not digitally signed and does not by itself prevent replacement, establish truth of source indicators, or create an inviolable execution environment."
+}

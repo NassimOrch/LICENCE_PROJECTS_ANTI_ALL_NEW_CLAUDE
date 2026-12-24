@@ -1,0 +1,30 @@
+{
+  "project_id": "example-saas-core",
+  "evidence_date": "2026-12-24",
+  "top_employer_share_of_merge_or_release_authority": 0.66,
+  "contributor_absence_factor": 2,
+  "independent_release_paths": 1,
+  "reproducible_build_passed": false,
+  "portable_export_test_passed": false,
+  "neutral_trademark_steward": false,
+  "multi_party_release_key_control": false,
+  "independent_repository_admin": true,
+  "succession_plan_published": false,
+  "license_evidence": {
+    "human_reviewed": false,
+    "confirmed_breach": false,
+    "notice_issued": false,
+    "cure_effective": false,
+    "termination_effective_under_license_and_law": false,
+    "reinstatement_effective_under_license_and_law": false,
+    "reviewer_id": "",
+    "evidence_reference": ""
+  },
+  "market_conduct_indicators": ["data_lock_in"],
+  "policy": {
+    "top_employer_share_alert": 0.5,
+    "bus_factor_alert_at_or_below": 2,
+    "minimum_independent_release_paths": 2,
+    "policy_version": "OCRF-0.1.0-PILOT"
+  }
+}
