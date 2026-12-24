@@ -12,6 +12,10 @@
 **Overall status / Statut global:** Research, prototypes, and draft licenses — no legal validation or real-world testing is claimed.  
 Recherche, prototypes et projets de licence — aucune validation juridique ni expérimentation sur le terrain n’est revendiquée.
 
+**Repository license / Licence du dépôt:** [Dynamic Commons License v0.1](LICENSE), with all repository files covered by [DCL-NOTICE](DCL-NOTICE.md). This is an experimental, conditional source-available license, not an OSI-approved Open Source license. Third-party components remain subject to their own notices and licenses.
+
+**Licence du dépôt :** [Dynamic Commons License v0.1](LICENSE), tous les fichiers du dépôt étant couverts par [DCL-NOTICE](DCL-NOTICE.md). Il s’agit d’une licence expérimentale conditionnelle de type source-available, et non d’une licence Open Source approuvée par l’OSI. Les composants tiers restent soumis à leurs propres licences et notices.
+
 ---
 
 # PART I — ENGLISH GLOBAL GUIDE
